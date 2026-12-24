@@ -1,0 +1,19 @@
+node_modules/
+dist/
+server/bin/
+server/data/
+client/library/
+client/temp/
+client/local/
+client/build/
+.env
+.DS_Store
+test-results/
+
+project.private.config.json
+
+backups/
+
+# IDE metadata and local environment overrides
+.idea/
+.env.*

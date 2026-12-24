@@ -1,0 +1,23 @@
+{
+  "name": "starbud-defense",
+  "version": "2.0.0",
+  "description": "星芽防线 · 超进化，微信横屏无尽塔防",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-web.js",
+    "audio": "node scripts/audio.js",
+    "start": "node scripts/build-web.js --serve",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "npm run build && node tests/browser.js",
+    "balance": "node scripts/balance.js",
+    "art": "node scripts/art/index.js",
+    "pack": "node scripts/pack.js",
+    "verify": "npm test && npm run balance && npm run test:browser && npm run pack"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.57.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "description": "星芽防线 · 超进化",
+  "compileType": "game",
+  "appid": "touristappid",
+  "projectname": "starbud-defense",
+  "miniprogramRoot": "minigame/",
+  "minigameRoot": "minigame/",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "minified": true,
+    "enhance": true,
+    "postcss": false
+  }
+}

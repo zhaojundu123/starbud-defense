@@ -1,0 +1,42 @@
+<linearGradient id="leaf" x2=".16" y2="1"><stop stop-color="#eaff67"/><stop offset=".37" stop-color="#82ee57"/><stop offset=".74" stop-color="#0fa766"/><stop offset="1" stop-color="#087268"/></linearGradient>
+<linearGradient id="hood" x2=".32" y2=".92"><stop stop-color="#94f98e"/><stop offset=".23" stop-color="#2dcc79"/><stop offset=".72" stop-color="#0d835e"/><stop offset="1" stop-color="#0a4056"/></linearGradient>
+<linearGradient id="cloak" x2=".45" y2="1"><stop stop-color="#ffad3d"/><stop offset=".32" stop-color="#f84b2f"/><stop offset="1" stop-color="#b32349"/></linearGradient>
+<linearGradient id="face" x2=".2" y2="1"><stop stop-color="#101434"/><stop offset="1" stop-color="#253958"/></linearGradient>
+<g id="avatar" class="ink" style="stroke:#0b2237;stroke-width:5">
+<path d="M-56-86Q-90-81-120-117Q-122-89-99-69L-131-70Q-99-23-35-59L-8-77Z" fill="url(#cloak)"/>
+<path d="M-120-65L-95-62-108-80-87-62-44-68Q-92-40-120-65" fill="#ffae4d" class="n"/>
+<path d="M-26-70Q-57-27-32-12Q-16-3 7-13Q22-9 41-13Q53-20 46-32L28-73Z" fill="url(#hood)"/>
+<path d="M-44-18Q-52-3-34-2L-8-4Q-6-16-25-25ZM19-27L20-5Q57 1 57-10L48-22Z" fill="#594040"/>
+<path d="M-48-48Q1-65 46-44L42-27Q-5-14-46-27Z" fill="#7e4235"/>
+<path d="M-15-42L17-44L20-27-12-23Z" fill="url(#golden)" class="s"/>
+<path d="M-47-64L-72-24-28-38-29-19-1-42 28-27 48-28 52-75Z" fill="url(#leaf)"/>
+<path d="M-32-193Q-76-185-83-140Q-98-106-74-76Q-28-46 50-68Q105-96 66-165Q21-213-32-193Z" fill="url(#hood)"/>
+<path d="M-77-150Q-77-186-27-194Q28-218 76-155Q63-166 37-153L44-173Q19-160 11-143Q-3-160-31-159L-22-149Q-46-144-64-127L-56-155Z" fill="url(#leaf)" class="s"/>
+<path d="M-72-166Q-45-203 9-190Q-31-189-46-174L-44-184Z" class="n" fill="#e1ffa3"/>
+<path d="M-63-94Q-78-135-39-146Q-10-158 9-135C26-163 67-149 73-120Q86-68 15-67Q-48-65-63-94Z" fill="url(#face)" class="s"/>
+<path d="M-66-104Q-52-84-45-84L-49-90Q-13-70 28-78L50-84Q43-73 28-68Q-48-52-66-104Z" fill="#35557c" class="n"/>
+<g transform="translate(14 -111) scale(1.52 1.62)"><use xlink:href="#gaze"/></g>
+<path d="M-42-111L-51-103-38-103M62-104L55-97 65-97" stroke="#72dcb6" class="s air"/>
+<path d="M-88-128Q-113-146-107-163L-72-150L-77-103Q-100-109-110-136Z" fill="url(#leaf)"/>
+<circle cx="-74" cy="-119" r="13" fill="url(#golden)" class="s"/>
+<path d="M-85-79Q-69-67-48-69Q-13-55 56-76L50-56 4-35-59-51Z" fill="url(#cloak)"/>
+<path d="M-71-72Q-16-50 40-66L17-58-14-57Z" class="n" fill="#ffc64a"/>
+<path d="M-36-60L-21-74-3-58-22-43Z" class="s" fill="url(#golden)"/>
+<path d="M-30-59L-21-67-12-58-21-49Z" class="fine" fill="#4dffcd"/>
+<path d="M-8-190Q-83-165-112-233Q-65-222-48-233Q-21-229-8-190Z" fill="url(#leaf)"/>
+<path d="M-15-187Q34-254 103-228Q86-172 1-176Z" fill="url(#leaf)"/>
+<path class="n" d="M-94-222L-49-216-32-207-8-187-38-201-45-198-57-209M0-186L28-209Q58-228 91-227L52-214 57-212 35-209Z" fill="#f9ffac"/>
+<path d="M-14-180L-7-193 11-185 8-166-4-158Z" class="s" fill="url(#golden)"/>
+<path d="M-9-180L-5-188 6-183 2-169Z" class="n" fill="#73ffac"/>
+</g>
+<g id="weapon" class="ink" style="stroke:#102036;stroke-width:4">
+<path d="M14-48L-15 0 18 56" stroke="#fff9bf" class="s air"/>
+<path d="M-42-6L37-9 45 1 32 8-41 10Z" fill="#744129"/>
+<path d="M0-58Q73-11 6 61L2 45 18 20-5 27 17 1-2-30 18-22 1-41Z" fill="url(#golden)"/>
+<path class="n" d="M12-39Q49-9 14 39L31 3Z" fill="#7fffc5"/>
+<path d="M-37-5L39-7 36-15 66-1 37 11 38 5-40 8Z" class="s" fill="#a3fa56"/>
+<path d="M-27 0L32-4 53 0 29 1Z" class="n" fill="#fcffd9"/>
+<path d="M-53 6Q-72-8-58-19L-39-16-34-13Q-26-18-25-8L-24 11Q-41 25-53 6Z" fill="url(#hood)"/>
+<path d="M-50-13L-37-8-37 11-50 6Z" fill="url(#golden)" class="s"/>
+<path d="M17-10L29-1 19 10 10-1Z" fill="#28efbb" class="s"/>
+</g>
