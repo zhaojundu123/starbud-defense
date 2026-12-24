@@ -10,9 +10,11 @@
 
 ## 快速开始
 
-准备 Node.js 18 或更高版本和 npm。在仓库根目录运行以下命令。
+准备 Git、Node.js 18 或更高版本和 npm。无需登录 GitHub，复制以下命令即可下载并启动游戏。已有源码时，在仓库根目录执行最后两行即可。
 
 ```sh
+git clone https://github.com/zhaojundu123/starbud-defense.git
+cd starbud-defense
 npm ci
 npm start
 ```
